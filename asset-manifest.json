@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/To-Do-List-App/static/css/main.9f45aaad.css",
+    "main.js": "/To-Do-List-App/static/js/main.0665f860.js",
+    "static/js/453.ed3810f9.chunk.js": "/To-Do-List-App/static/js/453.ed3810f9.chunk.js",
+    "static/media/BreeSerif-Regular.ttf": "/To-Do-List-App/static/media/BreeSerif-Regular.751eb941c0e1335ad247.ttf",
+    "index.html": "/To-Do-List-App/index.html",
+    "main.9f45aaad.css.map": "/To-Do-List-App/static/css/main.9f45aaad.css.map",
+    "main.0665f860.js.map": "/To-Do-List-App/static/js/main.0665f860.js.map",
+    "453.ed3810f9.chunk.js.map": "/To-Do-List-App/static/js/453.ed3810f9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9f45aaad.css",
+    "static/js/main.0665f860.js"
+  ]
+}
