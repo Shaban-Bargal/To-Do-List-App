@@ -1,0 +1,30 @@
+
+
+.iconButton {
+  transition: all 0.3s !important;
+}
+
+.iconButton:hover {
+  background: #c5c5c5 !important;
+  box-shadow: 0px 7px 7px rgb(0, 0, 0 , 0,4);
+}
+.to-Do-card {
+  transition: all 0.4s !important;
+}
+.to-Do-card:hover {
+  padding: 15px 0px;
+  box-shadow: 0px 7px 7px rgb(0, 0, 0 , 0,4);
+
+}
+.css-1lt5qva-MuiCardContent-root{ 
+  padding: 6px !important;
+}
+
+/* fonts */
+
+@font-face {
+  font-family: MyFont;
+  src: url("../public/Fonts/BreeSerif-Regular.ttf");
+}
+
+/* end fonts */

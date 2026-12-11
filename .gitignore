@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+
+# production build (the deployed build lives at the repo root)
+build/
+
+# misc
+.DS_Store
+npm-debug.log*
+.env
+.env.local
