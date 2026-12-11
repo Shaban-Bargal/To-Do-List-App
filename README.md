@@ -1,8 +1,8 @@
 # To-Do List
 
-A small React task app: add a task, edit it, delete it, and mark it done. Filters for all, active and completed.
+Live demo: https://shaban-bargal.github.io/To-Do-List-App/
 
-Live: https://shaban-bargal.github.io/To-Do-List-App/
+A small React task app: add a task, edit it, delete it, and mark it done. Filters for all, active and completed.
 
 ## Stack
 
